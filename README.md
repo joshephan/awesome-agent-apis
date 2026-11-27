@@ -752,6 +752,7 @@
 | [Open Exchange Rates](https://openexchangerates.org/api) | Currency data | 🟡 API Key | ✅ | ✅ |
 | [CurrencyBeacon](https://currencybeacon.com/) | Exchange rates | 🟡 API Key | ✅ | ✅ |
 | [XE Currency](https://www.xe.com/xecurrencydata/) | Currency converter | 🟡 API Key | ✅ | ✅ |
+| [SiftingIO](https://sifting.io/x402) | Forex, crypto, metals, US stocks and SEC data via x402 in USDC on Base, no API key | 🔴 x402 | ✅ | ✅ |
 
 ---
 
