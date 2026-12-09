@@ -2952,6 +2952,7 @@ These APIs require **no authentication** — perfect for rapid prototyping and t
 | [Onfido / Entrust](https://documentation.identity.entrust.com/api/latest/) | Document + biometric verification — SDKs for mobile + web | 🟡 API Key | ✅ | ✅ |
 | [iDenfy](https://www.idenfy.com/) | Human-in-loop KYC — 3D liveness, 200+ countries, pay-for-success | 🟡 API Key | ✅ | ✅ |
 | [Didit](https://didit.me/) | Unified IDV — liveness, face matching, AML, free tier | 🟡 API Key | ✅ | ✅ |
+| [secuveri](https://app.secuveri.com/docs) | Swiss identity and age verification — ID and NFC checks, liveness, face match, AML screening; free sandbox, OpenAPI spec and hosted MCP server | 🟡 API Key | ✅ | ✅ |
 
 ---
 
