@@ -1456,6 +1456,9 @@
 ---
 
 ## No Auth Required (Quick Start)
+
+- [ParlayAPI NBA sample](https://parlay-api.com/v1/try/basketball_nba/odds) - Read the game and bookmaker arrays without a key.
+
 ## Final 100 APIs to Hit 1000!
 
 ### Database & Backend Services
@@ -4589,6 +4592,7 @@ These APIs require **no authentication** — perfect for rapid prototyping and t
 
 | API | Description | Auth | HTTPS | Agent-Friendly |
 |-----|-------------|------|-------|----------------|
+| [ParlayAPI preview](https://parlay-api.com/try) | NBA moneylines by bookmaker, up to five games per request and 60 requests per hour per IP | 🟢 No | ✅ | ⚠️ |
 | [Sportradar](https://developer.sportradar.com/) | Premium sports data, odds, and imagery for global leagues | 🟡 API Key | ✅ | ✅⭐ |
 | [The Odds API](https://the-odds-api.com/) | Live and upcoming sports betting odds from 70+ bookmakers | 🟡 API Key | ✅ | ✅⭐ |
 | [API-Football](https://www.api-football.com/) | RESTful football/soccer API with fixtures, standings, and stats | 🟡 API Key | ✅ | ✅⭐ |
