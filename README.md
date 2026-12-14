@@ -1044,6 +1044,7 @@
 | [Infermedica](https://developer.infermedica.com/) | Medical AI | 🟡 API Key | ✅ | ✅ |
 | [Lexigram](https://docs.lexigram.io/) | Medical NLP | 🟡 API Key | ✅ | ✅ |
 | [UMLS](https://www.nlm.nih.gov/research/umls/knowledge_sources/metathesaurus/index.html) | Medical terminology | 🟡 API Key | ✅ | ✅ |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Open multilingual medical reference API, knowledge graph, 16 clinical calculators & zero-auth MCP | 🟢 No | ✅ | ✅ |
 
 ---
 
