@@ -1024,6 +1024,7 @@
 | [Clash of Clans](https://developer.clashofclans.com/) | CoC game data | 🟡 API Key | ✅ | ✅ |
 | [Clash Royale](https://developer.clashroyale.com/) | Clash Royale data | 🟡 API Key | ✅ | ✅ |
 | [Brawl Stars](https://developer.brawlstars.com/) | Brawl Stars API | 🟡 API Key | ✅ | ✅ |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Find Pokémon by name and type for a team picker | 🟢 No | ✅ | ✅ |
 
 ---
 
@@ -2083,6 +2084,7 @@ These APIs require **no authentication** — perfect for rapid prototyping and t
 - [Chuck Norris Jokes](https://api.chucknorris.io/) — Random jokes
 - [Dog CEO](https://dog.ceo/dog-api/) — Random dog images
 - [Advice Slip](https://api.adviceslip.com/) — Random advice
+- [TypeMatchup](https://www.typematchup.org/api/agent/search?q=garchomp&type=ground) — Look up Garchomp’s types and generation
 
 ### Science
 - [SpaceX](https://github.com/r-spacex/SpaceX-API) — SpaceX data
