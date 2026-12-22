@@ -665,6 +665,7 @@
 | [Coinpaprika](https://api.coinpaprika.com) | Cryptocurrency prices and market data | 🟢 No | ✅ | ✅ |
 | [Blockchain.com](https://www.blockchain.com/api) | Bitcoin blockchain data | 🟢 No | ✅ | ✅ |
 | [Mempool](https://mempool.space/api) | Bitcoin transaction fee API | 🟢 No | ✅ | ✅ |
+| [SomeNano Node](https://node.somenano.com/) | Free public Nano (XNO) node RPC: balances, account history and blocks for a feeless payment network | 🟢 No | ✅ | ✅ |
 | [CoinMarketCap](https://coinmarketcap.com/api/) | Cryptocurrency prices and market data | 🟡 API Key | ✅ | ✅ |
 | [Binance](https://github.com/binance/binance-spot-api-docs) | Cryptocurrency exchange trading | 🟡 API Key | ✅ | ✅ |
 | [Coinbase](https://developers.coinbase.com) | Bitcoin, Ethereum, and more prices | 🟡 API Key | ✅ | ✅ |
