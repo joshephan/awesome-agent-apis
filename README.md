@@ -658,6 +658,7 @@
 
 | API | Description | Auth | HTTPS | Agent-Friendly |
 |-----|-------------|------|-------|----------------|
+| [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) | Public token pair discovery by network, including [Optimism](https://www.bitpont.com/swap/optimism/) | 🟢 No | ✅ | ✅ |
 | [CoinGecko](http://www.coingecko.com/api) | Cryptocurrency prices, market data, and stats | 🟢 No | ✅ | ✅⭐ |
 | [CoinCap](https://docs.coincap.io/) | Real-time cryptocurrency pricing | 🟢 No | ✅ | ✅ |
 | [CoinDesk](https://old.coindesk.com/coindesk-api/) | Bitcoin Price Index (BPI) in multiple currencies | 🟢 No | ✅ | ✅ |
@@ -1456,6 +1457,9 @@
 ---
 
 ## No Auth Required (Quick Start)
+
+- [Bitpont MCP](#blockchain--crypto) — token pair discovery only.
+
 ## Final 100 APIs to Hit 1000!
 
 ### Database & Backend Services
