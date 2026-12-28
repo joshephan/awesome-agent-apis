@@ -702,6 +702,7 @@
 | [What3Words](https://developer.what3words.com/) | Location addressing | 🟡 API Key | ✅ | ✅ |
 | [Mapbox Geocoding](https://docs.mapbox.com/api/search/geocoding/) | Location search | 🟡 API Key | ✅ | ✅ |
 | [Here Geocoding](https://developer.here.com/documentation/geocoding-search-api) | Address search | 🟡 API Key | ✅ | ✅ |
+| [Leadsets](https://www.leadsets.ai) | B2B people and company search, contact enrichment, email verification, and website scraping API + remote MCP server (free tier: 1,000 enrichments + 100 search records) | `apiKey` | ✅ | ✅ |
 
 ---
 
