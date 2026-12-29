@@ -763,6 +763,7 @@
 | [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) | Structured knowledge base | 🟢 No | ✅ | ✅ |
 | [Archive.org](https://archive.readme.io/docs) | The Internet Archive | 🟢 No | ✅ | ✅ |
 | [Brave Search](https://brave.com/search/api/) | Web search API | 🟡 API Key | ✅ | ✅ |
+| [TranscriptFeed](https://transcriptfeed.com/docs) | YouTube transcripts (JSON, Markdown, SRT, RAG chunks), batching, metadata, comments, search, playlists, RSS & MCP | 🟡 API Key | ✅ | ⚠️ |
 
 ---
 
