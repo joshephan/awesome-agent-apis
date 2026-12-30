@@ -1139,6 +1139,7 @@
 | [Namedays Calendar](https://nameday.abalin.net) | Namedays for multiple countries | 🟢 No | ✅ | ✅ |
 | [Czech Namedays](https://svatky.adresa.info) | Czech nameday lookup | 🟢 No | ❌ | ✅ |
 | [Holidays API](https://holidayapi.com/) | Historical holiday data | 🟡 API Key | ✅ | ✅ |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | Daily-updated Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines and guides | 🟢 No | ✅ | ✅ |
 
 ---
 
