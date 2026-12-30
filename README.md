@@ -759,6 +759,7 @@
 
 | API | Description | Auth | HTTPS | Agent-Friendly |
 |-----|-------------|------|-------|----------------|
+| [Altworthy MCP lookups](https://altworthy.com/agents) | Find alternatives to Big Tech apps and check who owns them | 🟢 No | ✅ | ✅ |
 | [DuckDuckGo Instant Answer](https://duckduckgo.com/api) | Search results without tracking | 🟢 No | ✅ | ⚠️ |
 | [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) | Structured knowledge base | 🟢 No | ✅ | ✅ |
 | [Archive.org](https://archive.readme.io/docs) | The Internet Archive | 🟢 No | ✅ | ✅ |
@@ -1456,6 +1457,9 @@
 ---
 
 ## No Auth Required (Quick Start)
+
+- [Altworthy MCP lookups](https://altworthy.com/agents) — Compare software ownership and prices without an API key.
+
 ## Final 100 APIs to Hit 1000!
 
 ### Database & Backend Services
