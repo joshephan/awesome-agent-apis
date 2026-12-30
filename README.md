@@ -852,6 +852,7 @@
 | [Spotify](https://developer.spotify.com/documentation/web-api/) | Music catalog and user data | 🔴 OAuth | ✅ | ⚠️ |
 | [TV Maze](https://www.tvmaze.com/api) | TV show database | 🟢 No | ✅ | ✅⭐ |
 | [TMDb](https://www.themoviedb.org/documentation/api) | Movies and TV shows | 🟡 API Key | ✅ | ✅⭐ |
+| [VidTidy API](https://api.vidtidy.cn) | Video subtitle/watermark cleanup, HD restore, transcript and prompt tools for own/authorized media; HTTP+JSON API and remote MCP (https://mcp.vidtidy.cn/mcp), pay-as-you-go with ¥1 trial credit, [pricing](https://vidtidy.cn/pricing) | 🟡 API Key | ✅ | ✅ |
 | [OMDb](http://www.omdbapi.com/) | Movie database | 🟡 API Key | ✅ | ✅⭐ |
 | [TVDB](https://thetvdb.com/api-information) | TV database | 🟡 API Key | ✅ | ✅ |
 | [Trakt](https://trakt.docs.apiary.io/) | Movie and TV tracking | 🔴 OAuth | ✅ | ⚠️ |
