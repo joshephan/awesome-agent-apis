@@ -2066,6 +2066,7 @@ These APIs require **no authentication** — perfect for rapid prototyping and t
 - [ReqRes](https://reqres.in/) — Hosted REST API for testing
 
 ### Data
+- [CatCasa Markets](https://catcasa.io/api/agent/v1?lang=en#markets) — Rental search city keys for Europe and Japan
 - [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page) — Encyclopedia data
 - [REST Countries](https://restcountries.com) — Country information
 - [Open Library](https://openlibrary.org/developers/api) — Book data
@@ -2817,6 +2818,7 @@ These APIs require **no authentication** — perfect for rapid prototyping and t
 | [RentCast API](https://developers.rentcast.io/) | 140M+ properties — rental estimates, listings, market trends | 🟡 API Key | ✅ | ✅⭐ |
 | [SimplyRETS](https://docs.simplyrets.com/api/index.html) | MLS data via RETS/RESO standard — live listings | 🟡 API Key | ✅ | ✅⭐ |
 | [Bridge Interactive](https://www.bridgeinteractive.com/developers/bridge-api/) | Normalized MLS data from multiple boards + Zestimates | 🟡 API Key | ✅ | ✅⭐ |
+| [CatCasa Markets](https://catcasa.io/api/agent/v1?lang=en#markets) | Supported rental search city keys in Europe and Japan, without vacancy data | 🟢 No | ✅ | ✅ |
 | [Mashvisor API](https://www.mashvisor.com/api) | Investment analytics — cap rate, cash-on-cash return | 🟡 API Key | ✅ | ✅ |
 | [Estated API](https://estated.com/) | Standardized property data — ownership, taxes, deeds | 🟡 API Key | ✅ | ✅ |
 | [BatchData API](https://batchdata.io/) | Property data + skip tracing — bulk queries supported | 🟡 API Key | ✅ | ✅ |
