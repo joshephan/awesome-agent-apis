@@ -752,6 +752,7 @@
 | [Open Exchange Rates](https://openexchangerates.org/api) | Currency data | 🟡 API Key | ✅ | ✅ |
 | [CurrencyBeacon](https://currencybeacon.com/) | Exchange rates | 🟡 API Key | ✅ | ✅ |
 | [XE Currency](https://www.xe.com/xecurrencydata/) | Currency converter | 🟡 API Key | ✅ | ✅ |
+| [AI K-Stock Data](https://aikstockdata.com) | Korean stocks (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART filing times, earnings; JSON/CSV + MCP | 🟢 No | ✅ | ✅⭐ |
 
 ---
 
